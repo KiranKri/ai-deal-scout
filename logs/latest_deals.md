@@ -2587,3 +2587,22 @@
 ## Run: 2026-11-29 16:18:20 IST
 - [Free Trials – Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870399340173-Free-Trials) | WebSearch | 👍 0
 
+## Run: 2026-11-30 17:32:57 IST
+- [Does Grammarly offer a Black Friday or Cyber Monday discount? – Grammarly Support](https://support.grammarly.com/hc/en-us/articles/31918121424013-Does-Grammarly-offer-a-Black-Friday-or-Cyber-Monday-discount) | WebSearch | 👍 0
+- [API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions) | WebSearch | 👍 0
+- [Personal Computer for HP - Perplexity](https://www.perplexity.ai/hub/partnerships-hp) | WebSearch | 👍 0
+- [GitHub - d3vzr/cursor-pro-discount: 🔑 Get 50% OFF your first month of Cursor Pro — verified referral link. Cursor AI code editor discount, promo code & coupon for 2026. Works on Pro, Pro+ and Ultra plans. · GitHub](https://github.com/d3vzr/cursor-pro-discount) | WebSearch | 👍 0
+- [promo-code · GitHub Topics · GitHub](https://github.com/topics/promo-code) | WebSearch | 👍 0
+- [You.com Coupon Codes (November 2026): 25% Off](https://www.couponswift.com/you/coupons) | WebSearch | 👍 0
+- [You.com Promo Code: 25% Off + 15 Coupons 2026](https://www.thephuketnews.com/deals/you.com) | WebSearch | 👍 0
+- [You.com Coupon Codes (17 Active Deals) Apr 2026](https://you.99firms.com) | WebSearch | 👍 0
+- [You.Com US Coupons | Flat 25% Discount & Offers](https://www.barakatalan.com/store/you-com-coupons) | WebSearch | 👍 0
+- [Kimi Promo Codes & Verified Deals | October 2026](https://kimi.sociablelabs.com/coupons) | WebSearch | 👍 0
+- [Kimi AI Free Trials – 319 Verified Deals | November 2026](https://kimi.proxycoupons.com) | WebSearch | 👍 0
+- [26 Verified Kimi Promo Codes & Deals | November 2026](https://kimi.envirogadget.com) | WebSearch | 👍 0
+- [21 Kimi Promo Codes & Verified Deals | November 2026](https://kimi.getrefe.com) | WebSearch | 👍 0
+- [Kimi Discount Code: How to Get Up to 30 Days Free Subscription (Exclusive Promo Link)](https://gamma.app/docs/Kimi-Discount-Code-How-to-Get-Up-to-30-Days-Free-Subscription-Exc-zqfh1v8l2u7o8g8?mode=doc) | WebSearch | 👍 0
+- [Kimi Pricing & Free Tier 2026 | uragent](https://uragent.org/tools/kimi) | WebSearch | 👍 0
+- [Kimi Referral Code: Up to 1 Year Free Credits (November 2026)](https://referral-links.uk/kimi) | WebSearch | 👍 0
+- [Free Kimi for Coding Plan discount link – already have an account so can't use it](https://www.reddit.com/r/nairobitechies/comments/1rkg3a4/free_kimi_for_coding_plan_discount_link_already) | WebSearch | 👍 0
+
