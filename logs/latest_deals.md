@@ -2606,3 +2606,12 @@
 - [Kimi Referral Code: Up to 1 Year Free Credits (November 2026)](https://referral-links.uk/kimi) | WebSearch | 👍 0
 - [Free Kimi for Coding Plan discount link – already have an account so can't use it](https://www.reddit.com/r/nairobitechies/comments/1rkg3a4/free_kimi_for_coding_plan_discount_link_already) | WebSearch | 👍 0
 
+## Run: 2026-12-02 01:12:31 IST
+- [Qwen API Discounts 2026: model-tier savings, caching, and enterprise pricing](https://costbench.com/software/llm-api-providers/qwen-api/discounts) | WebSearch | 👍 0
+- [Alibaba Cloud Bailian & Qwen Deals: Student Vouchers, Free Tokens & Model Promos | AI Promo Now](https://www.aipromonow.com/en/deals/bailian) | WebSearch | 👍 0
+- [Special Discounts for Qwen Models - Qoder CN](https://docs.qoder.cn/en/product-overview/qwen-3-7-series-model-staggering-discount) | WebSearch | 👍 0
+- [Exclusive Rewards For Community Campfire Members 🔥](https://www.campfire.deals/qwen-ai) | WebSearch | 👍 0
+- [DeepSeek Discount Codes 2026 – 50% Off February 2026 Discount Codes - discountfix.blog](https://discountfix.blog/deepseek-discount-codes-2026) | WebSearch | 👍 0
+- [DeepSeek offers 75 percent discount on DeepSeek V4 Pro for developers | Межа](https://mezha.net/eng/bukvy/a9a4db88_deepseek_offers_75_percent) | WebSearch | 👍 0
+- [DeepSeek Discounts 2026: off-peak pricing, caching savings, and provider arbitrage](https://costbench.com/software/ai-chatbots/deepseek/discounts) | WebSearch | 👍 0
+
