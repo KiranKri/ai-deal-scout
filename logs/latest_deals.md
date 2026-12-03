@@ -2615,3 +2615,19 @@
 - [DeepSeek offers 75 percent discount on DeepSeek V4 Pro for developers | Межа](https://mezha.net/eng/bukvy/a9a4db88_deepseek_offers_75_percent) | WebSearch | 👍 0
 - [DeepSeek Discounts 2026: off-peak pricing, caching savings, and provider arbitrage](https://costbench.com/software/ai-chatbots/deepseek/discounts) | WebSearch | 👍 0
 
+## Run: 2026-12-03 06:20:45 IST
+- [Subject: Request for a One-Month Free Trial Due to Personal Hardship - Use cases and examples - OpenAI Developer Community](https://community.openai.com/t/subject-request-for-a-one-month-free-trial-due-to-personal-hardship/1121944) | WebSearch | 👍 0
+- [Why I have no free trial usage - API - OpenAI Developer Community](https://community.openai.com/t/why-i-have-no-free-trial-usage/123757) | WebSearch | 👍 0
+- [Free trial and paid comparison - Feedback - Cursor - Community Forum](https://forum.cursor.com/t/free-trial-and-paid-comparison/56651) | WebSearch | 👍 0
+- [Beyond efficiency: PayPal expands what's possible to build with AI · Cursor](https://cursor.com/blog/paypal) | WebSearch | 👍 0
+- [Lovable 🤝 Lenny](https://lovable.dev/lenny) | WebSearch | 👍 0
+- [Massive HeyGen Savings November 2026 | Black Friday Sale](https://couponsaturn.com/deals/heygen-discount) | WebSearch | 👍 0
+- [HeyGen Coupon - TechFFI - Coupons, Promo Codes & Deals](https://techffi.com/heygen-coupon) | WebSearch | 👍 0
+- [Heygen Promo Codes: Flat 22% Off Coupons | Nov 2026](https://heygen.grabon.com/coupons) | WebSearch | 👍 0
+- [HeyGen Promo Codes And Pricing In 2026 ($60 Off)](https://wayiwork.com/perks/heygen) | WebSearch | 👍 0
+- [6 Synthesia Coupon Codes - Working 75% OFF (Dec 2026)](https://techiecoupons.com/store/synthesia) | WebSearch | 👍 0
+- [50% Off Synthesia Promo Code December 2026](https://synthesia.promopro.co.uk) | WebSearch | 👍 0
+- [Synthesia Promo Code & Pricing (2026) - WayIWork](https://wayiwork.com/perks/synthesia) | WebSearch | 👍 0
+- [18 Verified Synthesia Synthesia Coupons & Deals | November 2026](https://synthesia.envirogadget.com) | WebSearch | 👍 0
+- [Synthesia Promo Code - 50% Off Coupon & Deals Jan 2026](https://couponbrowse.com/store/synthesia-promo-code) | WebSearch | 👍 0
+
