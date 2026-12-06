@@ -2663,3 +2663,16 @@
 - [Ideogram Pricing 2026: Plans, Hidden Costs & Alternatives](https://toolradar.com/tools/ideogram/pricing) | WebSearch | 👍 0
 - [Ideogram Pricing 2026 — Plans, Costs & Free Trial | AIToolPick](https://aitoolpick.org/pricing/ideogram) | WebSearch | 👍 0
 
+## Run: 2026-12-06 16:11:48 IST
+- [ChatGPT Go promotions and referrals | OpenAI Help Center](https://help.openai.com/en/articles/12501659-chatgpt-go-promotions-and-referrals) | WebSearch | 👍 0
+- [Cursor 50% loyalty discount, can it be used for upgrading to an annual subscription - Account & Billing - Cursor - Community Forum](https://forum.cursor.com/t/cursor-50-loyalty-discount-can-it-be-used-for-upgrading-to-an-annual-subscription/158702) | WebSearch | 👍 0
+- [How did cursor get its half price channel? - #9 by deanrie - Discussions - Cursor - Community Forum](https://forum.cursor.com/t/how-did-cursor-get-its-half-price-channel/168098/9) | WebSearch | 👍 0
+- [https://forum.cursor.com/t/free-cursor-ultra-with-grok/168286.json](https://forum.cursor.com/t/free-cursor-ultra-with-grok/168286.json) | WebSearch | 👍 0
+- [Windsurf AI Free Trial & Deals: April 2026 | NovaReviewHub](https://www.novareviewhub.com/deals/windsurf-free-trial-deals-2026) | WebSearch | 👍 0
+- [Windsurf Discounts 2026: Annual Savings & Promo Codes](https://costbench.com/software/ai-coding-assistants/windsurf/discounts) | WebSearch | 👍 0
+- [Codeium - Free Trial & Pricing - Try.fm](https://try.fm/ai-tools/codeium) | WebSearch | 👍 0
+- [Codeium AI Deal Codes 2026 - 60% Off February 2026 Deal Codes - dealsget.blog](https://dealsget.blog/codeium-ai-deal-codes-2026) | WebSearch | 👍 0
+- [Codeium Pricing 2026: $0-$30/user/month | CostBench](https://www.costbench.com/software/ai-coding-assistants/codeium) | WebSearch | 👍 0
+- [Codeium AI: Free & Powerful Coding Assistant](https://niotechone.com/ai-post/codeium-your-free-powerful-ai-coding-assistant) | WebSearch | 👍 0
+- [Codeium Pricing & Free Tier 2026 | uragent](https://uragent.org/tools/codeium) | WebSearch | 👍 0
+
