@@ -2676,3 +2676,13 @@
 - [Codeium AI: Free & Powerful Coding Assistant](https://niotechone.com/ai-post/codeium-your-free-powerful-ai-coding-assistant) | WebSearch | 👍 0
 - [Codeium Pricing & Free Tier 2026 | uragent](https://uragent.org/tools/codeium) | WebSearch | 👍 0
 
+## Run: 2026-12-07 17:23:43 IST
+- [Show HN: HK resellers are offering Claude/Codex offers 90% off](https://news.ycombinator.com/item?id=50793782) | HackerNews | 👍 1
+- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing?cb=20261204) | WebSearch | 👍 0
+- [Error: Sorry, your plan could not be changed at this time – Grammarly Support](https://support.grammarly.com/hc/en-us/articles/9182515060877-Error-Sorry-your-plan-could-not-be-changed-at-this-time) | WebSearch | 👍 0
+- [15% Off Tabnine Promo Code October 2026](https://tabnine.reviewsoffers.com) | WebSearch | 👍 0
+- [Tabnine Pricing 2026 — Plans, Costs & Free Trial | AIToolPick](https://aitoolpick.org/pricing/tabnine) | WebSearch | 👍 0
+- [Bolt.new Discount 2026: Up to 28% Off + Black Friday Sale Status | AIDeals](https://aideals.app/deals/bolt-new) | WebSearch | 👍 0
+- [Bolt.new Promo Code : Every Real Deal Checked](https://vibecoderjournal.com/bolt-new-promo-code) | WebSearch | 👍 0
+- [[Activate Deal] Bolt.new - Discount & Promo Codes (Dec 2026)](https://www.aitoolsaver.com/tools/bolt-new) | WebSearch | 👍 0
+
