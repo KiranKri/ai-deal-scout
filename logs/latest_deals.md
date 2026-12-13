@@ -2726,3 +2726,21 @@
 - [QuillBot Discount Coupon Code: Get 30% OFF [100% WORKING!]](https://digitalcreativemind.com/quillbot-discount-coupon-code) | WebSearch | 👍 0
 - [Best QuillBot Discount Code (20% off) | Mike Stuzzi](https://www.mikestuzzi.com/quillbot-discount-code) | WebSearch | 👍 0
 
+## Run: 2026-12-13 21:53:52 IST
+- [$1 Domain Promotion - Lovable Documentation](https://docs.lovable.dev/promotions/domain-promo-april) | WebSearch | 👍 0
+- [Pro Free Trial Terms (UK) | Lovable](https://lovable.dev/pro-trial-terms-uk) | WebSearch | 👍 0
+- [Pricing | Mistral](https://mistral.ai/en/pricing) | WebSearch | 👍 0
+- [https://docs.mistral.ai/admin/billing-usage/subscriptions.md](https://docs.mistral.ai/admin/billing-usage/subscriptions.md) | WebSearch | 👍 0
+- [https://docs.mistral.ai/llms/admin/billing-usage/subscriptions/llms.txt](https://docs.mistral.ai/llms/admin/billing-usage/subscriptions/llms.txt) | WebSearch | 👍 0
+- [Grammarly: Free AI Writing Assistance](https://www.grammarly.com?msockid=0ab5ca51f00d626f0b5edcbcf155639e) | WebSearch | 👍 0
+- [https://www.anthropic.com/pricing?utm_cta=website-homepage-platform-card-snowpark&lang=fr%3Fwtime%3Fwtime%3Fwtime%3Fwtime%3D%7Bseek_to_second_number%7D%3Fwtime%3D%7Bseek_to_second_number%7D%3Fwtime%3Fwtime](https://www.anthropic.com/pricing?utm_cta=website-homepage-platform-card-snowpark&lang=fr%3Fwtime%3Fwtime%3Fwtime%3Fwtime%3D%7Bseek_to_second_number%7D%3Fwtime%3D%7Bseek_to_second_number%7D%3Fwtime%3Fwtime) | WebSearch | 👍 0
+- [Claude Team plan for scientists — Promotional Offer Terms and Conditions \ Anthropic](https://www.anthropic.com/legal/team-plan-for-scientists-terms) | WebSearch | 👍 0
+- [Otter.ai Coupon Codes: 20% Off + 10 Coupons](https://otter-ai.99firms.com) | WebSearch | 👍 0
+- [51% Otter.ai Coupon Code | October 2026 | BravoVoucher](https://www.bravovoucher.co.uk/discount-code-otterai.html) | WebSearch | 👍 0
+- [Otter.ai Coupon Codes (December 2026): 33% Off (2 Verified)](https://www.couponswift.com/otter/coupons) | WebSearch | 👍 0
+- [Exclusive Rewards For El Ecosistema Startup Members](http://beneficios.ecosistemastartup.com/otter-ai) | WebSearch | 👍 0
+- [Otter.ai Promo Code: 20% Discount - 2026 - NachoNacho](https://nachonacho.com/product/otter) | WebSearch | 👍 0
+- [Phind Pricing & Free Tier 2026 | uragent](https://uragent.org/tools/phind) | WebSearch | 👍 0
+- [Phind Real Costs Beyond the Free Tier 2026 | True Cost Guide](https://comparedge.com/tools/phind/cost-guide) | WebSearch | 👍 0
+- [Phind Pricing 2026: Free, Pro & Business Plans from $20/user/mo](https://comparedge.com/tools/phind/pricing) | WebSearch | 👍 0
+
