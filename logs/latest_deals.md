@@ -2701,3 +2701,28 @@
 - [WriteSonic Promo Codes - WayIWork](https://wayiwork.com/perks/writesonic) | WebSearch | 👍 0
 - [7 Writesonic ai Promo Codes – Verified 70% OFF (Dec 2026)](https://techiecoupons.com/store/writesonic) | WebSearch | 👍 0
 
+## Run: 2026-12-13 21:12:05 IST
+- [Replit – Build apps and sites with AI](https://replit.com/iab_campaign) | WebSearch | 👍 0
+- [Teach Coding Remotely - free for public schools | Replit](https://replit.com/blog/remote) | WebSearch | 👍 0
+- [The 10 Best No-Code App Builders in 2026 | Replit](https://replit.com/discover/best-no-code-app-builder) | WebSearch | 👍 0
+- [The AI workspace that works for you. | Notion](https://www.notion.so/startups-apply) | WebSearch | 👍 0
+- [Create Coupons](https://www.notion.so/Create-Coupons-c7d2f245030e4eb8ae44adff302e007f?pvs=21) | WebSearch | 👍 0
+- [Guest Pass Terms \ Anthropic](https://www.anthropic.com/legal/guest-pass-terms) | WebSearch | 👍 0
+- [Cursor · Omar is giving you 50% off Cursor](https://cursor.com/lp-creator/omarontape) | WebSearch | 👍 0
+- [How did the half price discount come about - #5 by deanrie - Help - Cursor - Community Forum](https://forum.cursor.com/t/how-did-the-half-price-discount-come-about/168099/5) | WebSearch | 👍 0
+- [Redeem a free year of Perplexity Pro through Xfinity Rewards](https://www.perplexity.ai/hub/blog/redeem-a-free-year-of-perplexity-pro-through-xfinity-rewards) | WebSearch | 👍 0
+- [Google AI Pro & Ultra — get access to Gemini 2.5 Pro & more](https://gemini.google.com/advanced?juc=web&iuc=owned&huc=gemini_lp) | WebSearch | 👍 0
+- [Google AI Pro & Ultra — get access to Gemini 3 Pro & more](https://gemini.google.com/advanced?owc=web&nwc=owned&mwc=gemini_lp) | WebSearch | 👍 0
+- [GitHub - MastafaAi6/Sensei-Copilot-s: Sensei Copilot's Ai Promo Code Get Excited 86% OFF Discount · GitHub](https://github.com/MastafaAi6/Sensei-Copilot-s) | WebSearch | 👍 0
+- [Is Copilot Good for Learning Java? If Yes, are there any ways to save on Copilot subscription? · community · Discussion #203921 · GitHub](https://github.com/orgs/community/discussions/203921) | WebSearch | 👍 0
+- [Why are AI tools so expensive!!? (Looking to get Copilot plan and similar AI tools on a small budget) · community · Discussion #200652 · GitHub](https://github.com/community/community/discussions/200652) | WebSearch | 👍 0
+- [Copy.ai Discounts & Deals | AIDeals](https://aideals.app/deals/copy-ai) | WebSearch | 👍 0
+- [Copy.ai Deal (2026): Free Plan & Discount Options | SaaSOffers](https://saasoffers.tech/offers/copy-ai) | WebSearch | 👍 0
+- [60% Off - Copy.ai Promo Codes - August 2026](https://dealhack.com/coupons/copy-ai) | WebSearch | 👍 0
+- [5 Copy.ai Promo Codes - Avail 65% Discount (May 2026)](https://techiecoupons.com/store/copy-ai) | WebSearch | 👍 0
+- [Quillbot Discount Code: UPTO 80% OFF Coupons + Free Trial](https://www.desidime.com/stores/quillbot) | WebSearch | 👍 0
+- [QuillBot Deal 2026 - Get 58% OFF Annual Premium plan](https://wpism.com/quillbot-deal) | WebSearch | 👍 0
+- [30% Off QuillBot Discount Codes, Coupons | Dec 2026](https://grabon.com/quillbot-coupons) | WebSearch | 👍 0
+- [QuillBot Discount Coupon Code: Get 30% OFF [100% WORKING!]](https://digitalcreativemind.com/quillbot-discount-coupon-code) | WebSearch | 👍 0
+- [Best QuillBot Discount Code (20% off) | Mike Stuzzi](https://www.mikestuzzi.com/quillbot-discount-code) | WebSearch | 👍 0
+
