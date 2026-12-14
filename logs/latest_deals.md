@@ -2744,3 +2744,13 @@
 - [Phind Real Costs Beyond the Free Tier 2026 | True Cost Guide](https://comparedge.com/tools/phind/cost-guide) | WebSearch | 👍 0
 - [Phind Pricing 2026: Free, Pro & Business Plans from $20/user/mo](https://comparedge.com/tools/phind/pricing) | WebSearch | 👍 0
 
+## Run: 2026-12-14 23:19:51 IST
+- [10% Off Elicit Coupon Code March 2026 – Verified & Working](https://elicit.99firms.com) | WebSearch | 👍 0
+- [Elicit Discount 2026: Up to 39% Off + Black Friday Sale Status | AIDeals](https://aideals.app/deals/elicit) | WebSearch | 👍 0
+- [Unlock Savings with Elicit Promo Code](https://prezi.com/p/kcukz7nbfuxu/unlock-savings-with-elicit-promo-code) | WebSearch | 👍 0
+- [Elicit Coupon Codes (December 2026): 10% Off](https://www.couponswift.com/elicit/coupons) | WebSearch | 👍 0
+- [[70% OFF] Elicit - Promo Codes & Coupons (Dec 2026)](https://www.aitoolsaver.com/tools/elicit-ai) | WebSearch | 👍 0
+- [You.com Coupon Codes & Deals: 25% Off | 2026](https://www.hancinema.net/deals/you.com) | WebSearch | 👍 0
+- [25% Off You.com Coupon → 18 Promo Codes 2026](https://coupon.drivereasy.com/you.com) | WebSearch | 👍 0
+- [Six Months Discount on You.com Pro Plan](https://cloudcredits.io/providers/you/programs/tldr-pro-plan-discount-offer-via-youcom-partnership) | WebSearch | 👍 0
+
