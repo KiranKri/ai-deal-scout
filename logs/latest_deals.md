@@ -2754,3 +2754,16 @@
 - [25% Off You.com Coupon → 18 Promo Codes 2026](https://coupon.drivereasy.com/you.com) | WebSearch | 👍 0
 - [Six Months Discount on You.com Pro Plan](https://cloudcredits.io/providers/you/programs/tldr-pro-plan-discount-offer-via-youcom-partnership) | WebSearch | 👍 0
 
+## Run: 2026-12-16 03:28:14 IST
+- [Suno | An update to our downloads policy and Terms of Service](https://blog.suno.com/blog/suno-updates-tos) | WebSearch | 👍 0
+- [Code Terms | Runway](https://runwayml.com/code-terms) | WebSearch | 👍 0
+- [Two free months of Replit Pro | Replit](https://replit.com/holiday-promo-2026) | WebSearch | 👍 0
+- [Why is a coupon or promotion not available for my account? | Claude Help Center](https://support.anthropic.com/en/articles/11107691-why-is-the-coupon-or-promotion-for-claude-pro-not-available-for-my-account) | WebSearch | 👍 0
+- [Eligibility for the ChatGPT Google trial continues to be illegally exploited and monetized by countless individuals - #5 - Bugs - OpenAI Developer Community](https://community.openai.com/t/eligibility-for-the-chatgpt-google-trial-continues-to-be-illegally-exploited-and-monetized-by-countless-individuals/1379386/5) | WebSearch | 👍 0
+- [Student discounts for ChatGPT Plus (US/Canada) | OpenAI Help Center](https://help.openai.com/pt-br/articles/10968654-student-discounts-for-chatgpt-plus-uscanada) | WebSearch | 👍 0
+- [Kimi Promo Codes (December 2026) - 54 Active Codes](https://kimi.creativebin.com) | WebSearch | 👍 0
+- [Kimi deals, free credits & coupons | TaskPanel](https://taskpanel.io/tool/kimi) | WebSearch | 👍 0
+- [Kimi AI (Moonshot): Free 2M-Context Research Assistant + API Trial Credits | StartupCredits](https://startupcredits.org/resources/kimi) | WebSearch | 👍 0
+- [Buy Qwen AI at a Discount 🏷️ Great Deals & Quick Delivery – GGSel Marketplace](https://ggsel.net/en/catalog/qwen-ai) | WebSearch | 👍 0
+- [Qwen APP Education Discount Launches, Work Assistant Features Membership for 9.9 Yuan/Month | AIBase](https://news.aibase.com/news/30921) | WebSearch | 👍 0
+
