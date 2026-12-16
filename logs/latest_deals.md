@@ -2767,3 +2767,19 @@
 - [Buy Qwen AI at a Discount 🏷️ Great Deals & Quick Delivery – GGSel Marketplace](https://ggsel.net/en/catalog/qwen-ai) | WebSearch | 👍 0
 - [Qwen APP Education Discount Launches, Work Assistant Features Membership for 9.9 Yuan/Month | AIBase](https://news.aibase.com/news/30921) | WebSearch | 👍 0
 
+## Run: 2026-12-16 19:09:17 IST
+- [https://docs.midjourney.com/api/v2/help_center/articles/27870484040333.json](https://docs.midjourney.com/api/v2/help_center/articles/27870484040333.json) | WebSearch | 👍 0
+- [ElevenLabs Pricing | Black Friday Sale: Save up to 55%](https://elevenlabs.io/pricing#content) | WebSearch | 👍 0
+- [https://elevenlabs.io/docs/help-center/partnerships/do-you-offer-discounted-or-free-plans.md](https://elevenlabs.io/docs/help-center/partnerships/do-you-offer-discounted-or-free-plans.md) | WebSearch | 👍 0
+- [https://docs.lovable.dev/introduction/subscription-plans.md](https://docs.lovable.dev/introduction/subscription-plans.md) | WebSearch | 👍 0
+- [FREE TRIAL SUNO by ippotisioannis | Suno](https://suno.com/song/8453b7b1-080a-4797-8e0b-d5f3bc213e6d) | WebSearch | 👍 0
+- [https://students.suno.com/](https://students.suno.com) | WebSearch | 👍 0
+- [Suno | AI Music](https://suno.com/style/Opening%20with%20eerie%20synth%20pads%20and%20subtle%20piano%20arpeggios) | WebSearch | 👍 0
+- [The Free Trial Trap by KWAME | Suno](https://suno.com/song/d8a0b835-f80c-411f-ac98-4410cbdd6d59) | WebSearch | 👍 0
+- [Notion for startups | Notion Help](https://www.notion.so/help/notion-for-startups) | WebSearch | 👍 0
+- [DeepSeek deals, free credits & coupons | TaskPanel](https://taskpanel.io/tool/deepseek) | WebSearch | 👍 0
+- [DeepSeek Coupon Codes 2026 - 50% Off February 2026 Coupon Codes - couponrok.blog](https://couponrok.blog/deepseek-coupon-codes-2026) | WebSearch | 👍 0
+- [HeyGen Promo Code (December 2026): Current Discounts & Free Plan | AIDeals](https://aideals.app/promo-codes/heygen) | WebSearch | 👍 0
+- [HeyGen Discount Codes & Coupons | AI Deals Hub](https://aihotdeal.com/en/tool/HeyGen) | WebSearch | 👍 0
+- [heygen-discount-codes-2026 | NovaReviewHub](https://www.novareviewhub.com/deals/heygen-discount-codes-2026) | WebSearch | 👍 0
+
