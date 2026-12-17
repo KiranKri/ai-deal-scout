@@ -2783,3 +2783,24 @@
 - [HeyGen Discount Codes & Coupons | AI Deals Hub](https://aihotdeal.com/en/tool/HeyGen) | WebSearch | 👍 0
 - [heygen-discount-codes-2026 | NovaReviewHub](https://www.novareviewhub.com/deals/heygen-discount-codes-2026) | WebSearch | 👍 0
 
+## Run: 2026-12-17 14:13:03 IST
+- [Writesonic - 30% OFF](https://www.bitdegree.org/ai/goon/writesonic) | BitDegree | 👍 0
+- [Grammarly](https://click.grammarly.com/s/vb/nGZjHnrumjGVVKMY40h1TQNgYwZvj1YJqPP-eJlLSnN7_-DZiLPMgZLxGldUUEIVc9Ilcqqo0Mf6rwKh0l6ZwIrn2c-z7IEG1li-tf_fWmdxsCDsKqgsm85bCiZb2aj__AV6zu7tNi5zlPLYK-Kt_06MfDdYCmBaFV1YTg/uucnwjS5UPlz_179U242VnPZ0iUrteuc/8) | WebSearch | 👍 0
+- [Eligibility for the ChatGPT Google trial continues to be illegally exploited and monetized by countless individuals - #4 - Bugs - OpenAI Developer Community](https://community.openai.com/t/eligibility-for-the-chatgpt-google-trial-continues-to-be-illegally-exploited-and-monetized-by-countless-individuals/1379386/4) | WebSearch | 👍 0
+- [ChatGPT Plus promotions and referrals | OpenAI Help Center](https://help.openai.com/en/articles/10492689-chatgpt-plus-promotions-and-referrals) | WebSearch | 👍 0
+- [Is the Cursor Referral Discount Program Over? Will There Be Future Referral Campaigns? - Help - Grok - Community Forum](https://forum.cursor.com/t/is-the-cursor-referral-discount-program-over-will-there-be-future-referral-campaigns/166990) | WebSearch | 👍 0
+- [Cursor Referral Program - #23 by Limm - Discussions - Grok - Community Forum](https://forum.cursor.com/t/cursor-referral-program/40555/23) | WebSearch | 👍 0
+- [https://www.perplexity.ai/help-center/en/articles/10354305-coupons-discounts](https://www.perplexity.ai/help-center/en/articles/10354305-coupons-discounts) | WebSearch | 👍 0
+- [Get Perplexity Pro for Students for $10/mo](https://www.perplexity.ai/students) | WebSearch | 👍 0
+- [Redeem a free year of Perplexity Pro via Xfinity Rewards](https://www.perplexity.ai/en-GB/hub/blog/redeem-a-free-year-of-perplexity-pro-through-xfinity-rewards) | WebSearch | 👍 0
+- [Partner Promotions and Referral Programs - Perplexity Help Center](https://www.perplexity.ai/help-center/en/articles/11385821-partner-promotions-and-referral-programs) | WebSearch | 👍 0
+- [Eligible Uber One members can now unlock a complimentary full year of Perplexity Pro](https://www.perplexity.ai/hub/blog/eligible-uber-one-members-can-now-unlock-a-complimentary-full-year-of-perplexity-pro) | WebSearch | 👍 0
+- [github-copilot/redeem-coupon-instructions.md at main · karl-raad/github-copilot · GitHub](https://github.com/karl-raad/github-copilot/blob/main/redeem-coupon-instructions.md) | WebSearch | 👍 0
+- [Do you offer discounted or free plans? | ElevenLabs Documentation](https://elevenlabs.io/docs/help-center/partnerships/do-you-offer-discounted-or-free-plans) | WebSearch | 👍 0
+- [ElevenLabs Studio: All-in-One AI Editor for Creators](https://join.elevenlabs.io/studio) | WebSearch | 👍 0
+- [Black Friday & Cyber Monday 2026: Promotional Terms | ElevenLabs](https://join.elevenlabs.io/bfcm/terms) | WebSearch | 👍 0
+- [Synthesia Coupon Code 2026: Huge 25% Discount Deal](https://rytbee.com/synthesia-coupon-code) | WebSearch | 👍 0
+- [Synthesia AI 35% Off Discount Code (December 2026 Verified)](https://www.marketing91.com/synthesia-discount-code?wpcd_coupon=3672233) | WebSearch | 👍 0
+- [Synthesia Coupons & Promo Codes: Flat 50% OFF Dec 2026](https://www.savee.in/shop/synthesia-ai) | WebSearch | 👍 0
+- [70% OFF Descript promo code, coupon code and discount codes in October 2026 - India](https://descript.sample.net/coupons) | WebSearch | 👍 0
+
