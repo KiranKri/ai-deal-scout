@@ -2839,3 +2839,18 @@
 - [Windsurf Promo Codes & Discounts: February 2026 - ToolSwift](https://toolswift.com/windsurf-promo-codes-discounts-february-2026) | WebSearch | 👍 0
 - [Windsurf Discount 2026: Free Plan and $20 Pro, No Annual Deal | AIDeals](https://aideals.app/deals/windsurf) | WebSearch | 👍 0
 
+## Run: 2026-12-20 14:03:18 IST
+- [Replit vs VS Code: Comparison Guide | Replit](https://replit.com/discover/replit-vs-vscode) | WebSearch | 👍 0
+- [Claude Subscription Offers Terms and Conditions \ Anthropic](https://www.anthropic.com/legal/promotion-terms) | WebSearch | 👍 0
+- [Buy usage bundles | Claude Help Center](https://support.anthropic.com/en/articles/14246112-buy-usage-bundles) | WebSearch | 👍 0
+- [ChatGPT Business promotion disappeared after switching billing cadence, but the UI still shows the discount - Bugs - OpenAI Developer Community](https://community.openai.com/t/chatgpt-business-promotion-disappeared-after-switching-billing-cadence-but-the-ui-still-shows-the-discount/1387424) | WebSearch | 👍 0
+- [Demo / trial version - #7 by bairog - Feedback - Grok - Community Forum](https://forum.cursor.com/t/demo-trial-version/162713/7) | WebSearch | 👍 0
+- [Cursor Referral Program - #19 by kevinn - Discussions - Cursor - Community Forum](https://forum.cursor.com/t/cursor-referral-program/40555/19) | WebSearch | 👍 0
+- [Student Re-Verification Required - #299 by thrasher - Help - Cursor - Community Forum](https://forum.cursor.com/t/student-re-verification-required/132811/299) | WebSearch | 👍 0
+- [GitHub Copilot · Your AI coding agent · GitHub](https://github.com/features/copilot#footnote-1-ref-0) | WebSearch | 👍 0
+- [Are there any platforms to find Copilot coupon codes? · community · Discussion #204921 · GitHub](https://github.com/orgs/community/discussions/204921) | WebSearch | 👍 0
+- [Best AI Web Development Tool Promo Code — Top 10 Picks](https://etoolkit.in/best-ai-web-development-tool-promo-code) | WebSearch | 👍 0
+- [AI Student Discounts 2026: 25+ Verified Deals](https://vibecoderjournal.com/ai-student-discounts-2026) | WebSearch | 👍 0
+- [Qodo Deals 2026 | Open Source PR Agent Free - 2026](https://subscribed.fyi/codeium//deals) | WebSearch | 👍 0
+- [Tabnine | Reviews, Pricing, and Discounts](https://www.cubbie.com/companies/tabnine) | WebSearch | 👍 0
+
