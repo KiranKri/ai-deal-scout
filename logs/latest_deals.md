@@ -2854,3 +2854,14 @@
 - [Qodo Deals 2026 | Open Source PR Agent Free - 2026](https://subscribed.fyi/codeium//deals) | WebSearch | 👍 0
 - [Tabnine | Reviews, Pricing, and Discounts](https://www.cubbie.com/companies/tabnine) | WebSearch | 👍 0
 
+## Run: 2026-12-21 14:53:00 IST
+- [50% Off Lovable Pro | Brazil Offer](https://lovable.dev/meta-br) | WebSearch | 👍 0
+- [How to Start a Dance Studio That Fills Classes (2026 Guide) | Lovable](https://lovable.dev/guides/how-to-start-a-dance-studio-that-fills-classes) | WebSearch | 👍 0
+- [Promotion Terms | Runway](https://runwayml.com/hailuo-terms) | WebSearch | 👍 0
+- [Bolt.new: Free AI Tokens Daily + 20% Off | AI Credits](https://www.aicredits.tech/deals/bolt-new-free-tokens-daily) | WebSearch | 👍 0
+- [Bolt.new for Students: No Discount, but a Workable Free Route](https://professionalstoolkit.com/articles/bolt-new-for-students) | WebSearch | 👍 0
+- [Bolt.new deals, free credits & coupons | TaskPanel](https://taskpanel.io/tool/bolt-new) | WebSearch | 👍 0
+- [Jasper Coupons (2026) → 17% Off + 10k Free Credits](https://affninja.io/gocharlie-ai-lifetime-deal) | WebSearch | 👍 0
+- [Jasper Discount Codes December 2026 – 28 Verified Coupons](https://jasper.saver.com) | WebSearch | 👍 0
+- [Jasper AI Discount: Save 20% Yearly](https://freetrialdeals.com/deals/jasper-ai-discount) | WebSearch | 👍 0
+
