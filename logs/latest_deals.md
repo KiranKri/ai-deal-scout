@@ -2889,3 +2889,9 @@
 - [Fireflies, Otter, Granola & Krisp Promo Codes (Dec 2026)](https://vibecoderjournal.com/ai-meeting-notes-deals) | WebSearch | 👍 0
 - [Otter.ai Promo Codes & Pricing (50% Off In 2026)](https://wayiwork.com/perks/otter-ai) | WebSearch | 👍 0
 
+## Run: 2026-12-24 14:37:43 IST
+- [Phind Free vs Paid 2026: Which Plan for Developers?](https://noizz.io/insights/phind-free-vs-paid) | WebSearch | 👍 0
+- [Elicit Pricing 2026: Plans, Hidden Costs & Alternatives](https://toolradar.com/tools/elicit/pricing) | WebSearch | 👍 0
+- [Elicit Discount Code March 2026 – Save 50% on Research Plans Now!](https://elicitaipromocode.site) | WebSearch | 👍 0
+- [Elicit pricing: every plan, free plan and trial | ToolGPA](https://toolgpa.com/tools/elicit/pricing) | WebSearch | 👍 0
+
