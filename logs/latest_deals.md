@@ -2895,3 +2895,6 @@
 - [Elicit Discount Code March 2026 – Save 50% on Research Plans Now!](https://elicitaipromocode.site) | WebSearch | 👍 0
 - [Elicit pricing: every plan, free plan and trial | ToolGPA](https://toolgpa.com/tools/elicit/pricing) | WebSearch | 👍 0
 
+## Run: 2026-12-25 14:49:09 IST
+- [Six Months Discount on You.com Pro Plan | SaaSTweaks](https://saastweaks.com/startup-credits/you-tldr-pro-plan-discount-offer) | WebSearch | 👍 0
+
