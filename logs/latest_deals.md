@@ -2898,3 +2898,17 @@
 ## Run: 2026-12-25 14:49:09 IST
 - [Six Months Discount on You.com Pro Plan | SaaSTweaks](https://saastweaks.com/startup-credits/you-tldr-pro-plan-discount-offer) | WebSearch | 👍 0
 
+## Run: 2026-12-26 14:24:02 IST
+- [OpenAI Help Center](https://help.openai.com/en?q=free+trial&silentLogin=done) | WebSearch | 👍 0
+- [How did the half price discount come about - Help - Grok - Community Forum](https://forum.cursor.com/t/how-did-the-half-price-discount-come-about/168099) | WebSearch | 👍 0
+- [Qwen Pricing 2026: Plans, Costs and Calculator (Canada) | Ensurva](https://ensurva.com/ca/software-pricing/qwen) | WebSearch | 👍 0
+- [Exclusive Rewards For softstack Partner](https://deals.softstack.io/qwen-ai) | WebSearch | 👍 0
+- [Qwen Pricing (2026-09-18) · WireTensors](https://www.wiretensors.ai/pricing/qwen) | WebSearch | 👍 0
+- [Is Qwen Chat free? | TaskPanel](https://taskpanel.io/tool/qwen-chat) | WebSearch | 👍 0
+- [Experience AI Order in One Sentence, Qwen APP Issues 10 Million Free Coupon to Help Achieve Tea Freedom](https://www.aibase.com/news/www.aibase.com/news/25319) | WebSearch | 👍 0
+- [Qwen Pricing: Free Access, Plans & API Costs](https://try-qwen-ai.com/pricing) | WebSearch | 👍 0
+- [DeepSeek V3 Promo Code & Discount (2026): Up to 20% Off + Free Trial | AI Stack Insider](https://aistack-benchmarks.netlify.app/coupons/deepseek-v3-promo-code-discount-2026) | WebSearch | 👍 0
+- [DeepSeek Promo Codes For December 2026 - DeepSeek Coupon Codes](https://deepseek.grabon.com/coupons) | WebSearch | 👍 0
+- [DeepSeek Pricing 2026 — Plans, Costs & Free Trial | AIToolPick](https://aitoolpick.org/pricing/deepseek) | WebSearch | 👍 0
+- [DeepSeek Guide: Chat, Models, Pricing & API](https://dpseek.online) | WebSearch | 👍 0
+
