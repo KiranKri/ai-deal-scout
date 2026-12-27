@@ -2912,3 +2912,9 @@
 - [DeepSeek Pricing 2026 — Plans, Costs & Free Trial | AIToolPick](https://aitoolpick.org/pricing/deepseek) | WebSearch | 👍 0
 - [DeepSeek Guide: Chat, Models, Pricing & API](https://dpseek.online) | WebSearch | 👍 0
 
+## Run: 2026-12-27 14:40:48 IST
+- [Coursera Coupon Code Mar 2026 – 50% OFF Active Deals](https://github.com/coursera-coupon-code-2026-50-off) | WebSearch | 👍 0
+- [HeyGen Coupon Code (December 2026): Up to 20% Off](https://blog.kreativemedia.io/heygen-coupon-code) | WebSearch | 👍 0
+- [24 Heygen Coupon Codes & Deals | December 2026](https://appheygen.envirogadget.com) | WebSearch | 👍 0
+- [Synthesia Promo Code - 25%+ Extra 15% OFF For Today](https://www.couponzguru.com/synthesia-coupons) | WebSearch | 👍 0
+
