@@ -2918,3 +2918,10 @@
 - [24 Heygen Coupon Codes & Deals | December 2026](https://appheygen.envirogadget.com) | WebSearch | 👍 0
 - [Synthesia Promo Code - 25%+ Extra 15% OFF For Today](https://www.couponzguru.com/synthesia-coupons) | WebSearch | 👍 0
 
+## Run: 2026-12-28 15:36:41 IST
+- [GitHub - Kashan-2912/awesome-free-ai-credits: Hand-verified list of free AI credits, no-card LLM APIs, student discounts, and bootstrapped startup cloud grants — with real catches, card rules, and expired offers separated. Maintained by aicredits.tech. · GitHub](https://github.com/Kashan-2912/awesome-free-ai-credits) | WebSearch | 👍 0
+- [https://github.com/SonyAiq/Ember-Ai-](https://github.com/SonyAiq/Ember-Ai-) | WebSearch | 👍 0
+- [Descript Promo Codes & Discounts (2026): Coupons & Deals | PromptsRush](https://promptsrush.com/blog/descript-promo-codes) | WebSearch | 👍 0
+- [35% OFF Descript Discount Promo Code in December 2026](https://www.newcoupons.info/descript-discount-promo-code) | WebSearch | 👍 0
+- [Topaz Labs Discount Codes: $25 - June 2026](https://russia.mobilemall.co/topazlabs-com) | WebSearch | 👍 0
+
