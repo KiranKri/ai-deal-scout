@@ -2939,3 +2939,8 @@
 - [Codeium Discount - Up To 30% on Codeium Budget](https://www.spendbase.co/discounts/codeium) | WebSearch | 👍 0
 - [Codeium Pricing 2026: Plans & Real Costs | IdeaProof](https://ideaproof.io/saas-pricing/product/codeium) | WebSearch | 👍 0
 
+## Run: 2026-12-31 15:12:59 IST
+- [ChatGPT Pro 80% promotion — user experiences and trust in promotional offers - ChatGPT - OpenAI Developer Community](https://community.openai.com/t/chatgpt-pro-80-promotion-user-experiences-and-trust-in-promotional-offers/1433478) | WebSearch | 👍 0
+- [Tabnine Coupon Code & Promo Code | 50% Off (December 2026)](https://ratedcoupons.com/store/tabnine) | WebSearch | 👍 0
+- [Bolt.new Promo Codes And Pricing Deals (Up To 10% Off)](https://wayiwork.com/perks/bolt) | WebSearch | 👍 0
+
