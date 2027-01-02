@@ -2947,3 +2947,9 @@
 ## Run: 2027-01-01 15:30:36 IST
 - [Dubbing V2.5 Promo Terms](https://elevenlabs.io/dubbing-v2-5-promo-terms) | WebSearch | 👍 0
 
+## Run: 2027-01-02 14:58:20 IST
+- [Excited to try Cursor AI — any referral links? - #9 by deanrie - Discussions - Grok - Community Forum](https://forum.cursor.com/t/excited-to-try-cursor-ai-any-referral-links/167072/9) | WebSearch | 👍 0
+- [Exclusive Rewards For Mobil3 Members](https://builderpack.mobil3.xyz/copy-ai) | WebSearch | 👍 0
+- [Save up to 58% QuillBot Promo Codes & Discounts in January](https://quillbot.godiscounts.org) | WebSearch | 👍 0
+- [QuillBot Discount Codes: Save 74% in January 2027](https://quillbot.appwm.org) | WebSearch | 👍 0
+
